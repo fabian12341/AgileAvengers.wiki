@@ -1,1 +1,25 @@
-h
+# Agile Avengers
+## Roles de Equipo
+* **Product Owner:** Natalia Sofía Salgado García 
+* **Scrum Master:** Alejandro Hernández Villaseñor 
+* **Front-End Developer:** Javier Carlos Ayala
+* **Back-End Developer:** Fabián Treviño Villarreal
+* **Front & Back Developer:** José Miguel Guerrero Jiménez 
+
+## Misión
+Nuestra misión es empoderar a las startups con inteligencia artificial para transformar la manera en que se comunican con sus clientes. Buscamos ayudar a los equipos de soporte a tomar decisiones proactivas, reducir tiempos de respuesta y mejorar la satisfacción del cliente, convirtiendo cada interacción en una oportunidad para fidelizar y fortalecer la reputación de la empresa.
+
+## Visión
+Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteligencia artificial, transformando la manera en que las empresas interactúan con sus clientes, mejorando la eficiencia, empatía y calidad del servicio.
+
+## Valores
+* Innovación centrada en el usuario: Nos esforzamos por desarrollar soluciones innovadoras que realmente resuelvan las necesidades de nuestros usuarios.
+* Accesibilidad: Creemos que la tecnología debe ser accesible para todos. 
+* Responsabilidad: Asumimos la responsabilidad de nuestros productos, garantizando que sean seguros, confiables y éticos. 
+* Colaboración: Fomentamos un entorno de trabajo colaborativo donde la comunicación abierta y el trabajo en equipo son esenciales.
+* Transparencia: Practicamos la transparencia en todos nuestros procesos y decisiones. Queremos que nuestros clientes y usuarios comprendan cómo funcionan nuestros productos y cómo se utilizan sus datos.
+
+## Documentos
+* Documento de requerimientos: https://docs.google.com/document/d/1azSupoQUIDPAeirnYYZGDaz4hB5EjWJm2jG2UtgL-SQ/edit?usp=sharing
+* Documento de planeación: https://docs.google.com/document/d/1kLo7E-kcZNZI5SR5KrKzaLTShf_Oy-Npws4P5nPE67I/edit?usp=sharing
+
