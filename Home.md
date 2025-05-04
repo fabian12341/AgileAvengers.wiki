@@ -26,4 +26,7 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 * Documento de Evidencia de Sprint 2: https://docs.google.com/document/d/1SggPHXKl6O2JLsXiNOuWyV1yIl_8kH8gdMnSVlSlNk4/edit?usp=sharing
 * Documento de Portafolio de Calidad: https://docs.google.com/document/d/115MT2tKVuurZs3oLQ8_-r4g_yKp4GAybTBewB-k6pKE/edit?usp=sharing
 
+## Product Roadmap
+![sem 6 (3)](https://github.com/user-attachments/assets/7eb3728b-9d67-4184-aa46-c35a57234373)
+
 
