@@ -30,8 +30,8 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 * Encuesta de satisfacción al usuario:https://docs.google.com/forms/d/e/1FAIpQLSe5SyTqBSEI7jUzWQfg-8GwFx9QCt3eyR1soZ58_Pk0piot5A/viewform?usp=header
 * Lecciones aprendidas: https://drive.google.com/file/d/1WK_ga1Q8-xfpe32kTriIuqqkR1LHGr1H/view?usp=sharing
 * Documento de Diseño: https://docs.google.com/document/d/15sFg94BuVnpSTJMvZ__TVR51v49fH9T0/edit?usp=sharing&ouid=112768537533110237587&rtpof=true&sd=true
-*Plan de pruebas de aceptación: https://docs.google.com/document/d/1szFV11--rX9yREurjv4vcgPTbGILLCZoa31HvUnGwgA/edit?usp=sharing
-*Pruebas de seguridad: https://docs.google.com/document/d/1Mn-WZtBXIP8xAN9LbPs7k11reZpobDBiZef5C2OQn8M/edit?usp=sharing
+* Plan de pruebas de aceptación: https://docs.google.com/document/d/1szFV11--rX9yREurjv4vcgPTbGILLCZoa31HvUnGwgA/edit?usp=sharing
+* Pruebas de seguridad: https://docs.google.com/document/d/1Mn-WZtBXIP8xAN9LbPs7k11reZpobDBiZef5C2OQn8M/edit?usp=sharing
 
 ## Product Roadmap
 ![sem 6 (3)](https://github.com/user-attachments/assets/7eb3728b-9d67-4184-aa46-c35a57234373)
