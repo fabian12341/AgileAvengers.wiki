@@ -28,7 +28,10 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 * Documento de Evidencia de Sprint 3: https://docs.google.com/document/d/1pNrlVwywK6qXaZoTvIxuXRf7RKNAxDyAel7wIzQgpx0/edit?usp=sharing
 * Documento de Evidencia de Sprint 4: https://docs.google.com/document/d/1aE6Jo8-wJFYha6tDQdg27U5IPpkE45SlObiOu3n0d9U/edit?usp=sharing
 * Encuesta de satisfacción al usuario:https://docs.google.com/forms/d/e/1FAIpQLSe5SyTqBSEI7jUzWQfg-8GwFx9QCt3eyR1soZ58_Pk0piot5A/viewform?usp=header
+* Lecciones aprendidas: https://drive.google.com/file/d/1WK_ga1Q8-xfpe32kTriIuqqkR1LHGr1H/view?usp=sharing
 * Documento de Diseño: https://docs.google.com/document/d/15sFg94BuVnpSTJMvZ__TVR51v49fH9T0/edit?usp=sharing&ouid=112768537533110237587&rtpof=true&sd=true
+*Plan de pruebas de aceptación: https://docs.google.com/document/d/1szFV11--rX9yREurjv4vcgPTbGILLCZoa31HvUnGwgA/edit?usp=sharing
+*Pruebas de seguridad: https://docs.google.com/document/d/1Mn-WZtBXIP8xAN9LbPs7k11reZpobDBiZef5C2OQn8M/edit?usp=sharing
 
 ## Product Roadmap
 ![sem 6 (3)](https://github.com/user-attachments/assets/7eb3728b-9d67-4184-aa46-c35a57234373)
@@ -36,5 +39,7 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 ## Presentaciones
 * Sprint 1: https://www.canva.com/design/DAGjC25oiEo/F-9FgLru0oCnUbfRqSIoqg/edit?utm_content=DAGjC25oiEo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 * Sprint 2: https://www.canva.com/design/DAGlBDnQynA/Q6kNtdO9dl_UH2b2iG6QuQ/edit?utm_content=DAGlBDnQynA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+* Video explicativo de la funcionalidad: https://www.youtube.com/watch?v=QQypBII8ACs
+* Presentacion final utilizada: https://www.canva.com/design/DAGo9xnnQjw/aWfa8_3nlTyCvjd8tXqDdw/edit?utm_content=DAGo9xnnQjw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 
