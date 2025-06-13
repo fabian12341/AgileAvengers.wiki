@@ -39,6 +39,8 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 ## Presentaciones
 * Sprint 1: https://www.canva.com/design/DAGjC25oiEo/F-9FgLru0oCnUbfRqSIoqg/edit?utm_content=DAGjC25oiEo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 * Sprint 2: https://www.canva.com/design/DAGlBDnQynA/Q6kNtdO9dl_UH2b2iG6QuQ/edit?utm_content=DAGlBDnQynA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+* Sprint 3: https://www.canva.com/design/DAGncVAnwpM/RjyH6z1rNoMnm8H7rIUp8Q/edit?utm_content=DAGncVAnwpM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+* Sprint 4: https://www.canva.com/design/DAGowMLRu6w/xUS6tQoFXaMHtPxWuQ0txA/edit?utm_content=DAGowMLRu6w&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 * Video explicativo de la funcionalidad: https://www.youtube.com/watch?v=QQypBII8ACs
 * Presentacion final utilizada: https://www.canva.com/design/DAGo9xnnQjw/aWfa8_3nlTyCvjd8tXqDdw/edit?utm_content=DAGo9xnnQjw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
