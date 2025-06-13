@@ -34,7 +34,6 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 * Pruebas de seguridad: https://docs.google.com/document/d/1Mn-WZtBXIP8xAN9LbPs7k11reZpobDBiZef5C2OQn8M/edit?usp=sharing
 
 ## Product Roadmap
-![sem 6 (3)](https://github.com/user-attachments/assets/7eb3728b-9d67-4184-aa46-c35a57234373)
 ![image](https://github.com/user-attachments/assets/f911844e-0ae6-4e75-9639-219dcb0bdb5d)
 
 ## Presentaciones
