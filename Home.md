@@ -35,7 +35,7 @@ Nuestra visión es revolucionar el servicio al cliente mediante el uso de inteli
 
 ## Product Roadmap
 ![sem 6 (3)](https://github.com/user-attachments/assets/7eb3728b-9d67-4184-aa46-c35a57234373)
-![](https://drive.google.com/file/d/1DqJp71Y2W1itkLVmpzjQnVxfdvU7kK_K/view?usp=sharing)
+![image](https://github.com/user-attachments/assets/f911844e-0ae6-4e75-9639-219dcb0bdb5d)
 
 ## Presentaciones
 * Sprint 1: https://www.canva.com/design/DAGjC25oiEo/F-9FgLru0oCnUbfRqSIoqg/edit?utm_content=DAGjC25oiEo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
